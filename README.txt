@@ -1,0 +1,1 @@
+This is a sample README file for LAB-4 for full stack development lab to understand basics of Git and github
