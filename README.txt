@@ -1,1 +1,1 @@
-one line is edited
+Line 1 resolved and error is resolved
