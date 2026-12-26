@@ -1,1 +1,1 @@
-Line 1 edited by User 2 on branch-Y
+Line 1 combining User 1 and User 2 changes
